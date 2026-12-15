@@ -79,7 +79,12 @@ def analizar(p, h):
 
 
 def pct(a, b):
-    return round(100 * a / b, 1) if b else 0.0
+    return coma(100 * a / b if b else 0.0)
+
+
+def coma(x):
+    """Decimal con coma, como se escribe en Chile: 27,3."""
+    return f"{x:.1f}".replace(".", ",")
 
 
 def armar(chats, fecha):
@@ -112,7 +117,7 @@ def armar(chats, fecha):
         if malos:
             L += ["", f"### {e}", "", "| Chat | Hora | Primera respuesta | Causa probable | Qué conversar |",
                   "|---|---|---|---|---|"]
-            L += [f"| {c['id']} | {c['hora']} | {'sin respuesta' if c['pra'] is None else str(c['pra']) + ' min'} "
+            L += [f"| {c['id']} | {c['hora']} | {'sin respuesta' if c['pra'] is None else coma(c['pra']) + ' min'} "
                   f"| {c['causa']} | {QUE_CONVERSAR[c['causa']]} |" for c in malos]
     causas = {}
     for c in hor:

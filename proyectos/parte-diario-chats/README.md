@@ -89,7 +89,7 @@ Plan:
 1. Crear este README. ✔
 2. Guardar las reglas de clasificación y del mensaje en `areas/servicio-al-cliente/`. ✔
 3. Crear la skill `parte-diario-chats` con `crear-skill`. ✔
-4. Armar el día inventado y correr la skill sobre él.
+4. Armar el día inventado y correr la skill sobre él. ✔
 5. Mostrar el parte a Magda y corregir lo que haga falta.
 
 ## Estado y siguiente paso
@@ -102,7 +102,11 @@ Plan:
 - **2026-12-15:** skill `parte-diario-chats` creada, con su programa (`parte_diario.py`) y un caso inventado
   de 12 chats (`caso.md`), con lo esperado escrito antes de probar. Los partes con datos reales van en
   `partes/`, que Git no sube.
-- **Siguiente paso:** correr la skill sobre el caso inventado y comparar con lo esperado.
+- **2026-12-15:** prueba sobre el caso inventado: los 12 chats cayeron en el grupo esperado, con 27,3 % de
+  cumplimiento, 4 clientes para volver a contactar y 8 causas. Correcciones a la skill: decimales con coma; el
+  ejemplo de la regla del mensaje tenía cuatro frases y quedó en tres. Resultado:
+  [parte del caso](2026-12-09_parte-diario-chats_caso-inventado.md).
+- **Siguiente paso:** que Magda revise el parte y diga qué está mal o qué falta.
 - **Por confirmar con el Jefe SAC:** el orden de las causas probables.
 - **Queda pendiente:** que Efraín Moraga dé un acceso a los datos sin entrar con usuario al tablero. Sin eso,
   el parte depende de que alguien baje los archivos cada mañana.
@@ -114,3 +118,4 @@ Plan:
 - `usa` [Clasificar los chats del día](../../areas/servicio-al-cliente/clasificar-chats.md): reparte los chats en grupos
 - `usa` [Causa probable](../../areas/servicio-al-cliente/causa-probable.md): explica por qué un chat no cumplió
 - `usa` [Mensaje para volver a contactar](../../areas/servicio-al-cliente/mensaje-recontacto.md): guía los borradores
+- `usa` [Skill parte-diario-chats](../../.claude/skills/parte-diario-chats/SKILL.md): arma el parte cada día

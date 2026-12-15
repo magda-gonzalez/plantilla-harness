@@ -24,7 +24,7 @@ Claude deja un **borrador**; lo revisa y lo envía una ejecutiva o el Jefe SAC. 
 El cliente escribió «el purificador gotea por abajo desde ayer» y nadie le respondió.
 
 > Hola Camila, te escribe Maihue. Ayer nos contaste que tu purificador gotea por abajo y no te respondimos a
-> tiempo, lo siento. ¿Sigue goteando? Si me confirmas, hoy mismo vemos cómo solucionarlo.
+> tiempo, lo siento. ¿Sigue goteando, para verlo hoy mismo?
 
 ## Conexiones
 

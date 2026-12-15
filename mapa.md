@@ -11,12 +11,13 @@ flowchart LR
   n4["mensaje-recontacto.md"]
   n5["meta-primera-respuesta.md"]
   n6["2026-12-15-recontacto-por-chattigo.md"]
-  n7["parte-diario-chats/README.md"]
+  n7["2026-12-09_parte-diario-chats_caso-inventado.md"]
+  n8["parte-diario-chats/README.md"]
   n0 -->|usa| n5
   n0 -->|usa| n3
   n0 -->|usa| n2
   n0 -->|usa| n4
-  n0 -->|parte-de| n7
+  n0 -->|parte-de| n8
   n2 -->|usa| n3
   n2 -->|parte-de| n1
   n3 -->|usa| n5
@@ -25,10 +26,13 @@ flowchart LR
   n4 -->|parte-de| n1
   n5 -->|parte-de| n1
   n6 -->|precisa| n4
-  n7 -->|usa| n5
-  n7 -->|usa| n3
-  n7 -->|usa| n2
-  n7 -->|usa| n4
+  n7 -->|sale-de| n0
+  n7 -->|parte-de| n8
+  n8 -->|usa| n5
+  n8 -->|usa| n3
+  n8 -->|usa| n2
+  n8 -->|usa| n4
+  n8 -->|usa| n0
 ```
 
 ## En una lista
@@ -46,7 +50,10 @@ flowchart LR
 - `areas/servicio-al-cliente/mensaje-recontacto.md` parte-de `areas/servicio-al-cliente/README.md`
 - `areas/servicio-al-cliente/meta-primera-respuesta.md` parte-de `areas/servicio-al-cliente/README.md`
 - `decisiones/2026-12-15-recontacto-por-chattigo.md` precisa `areas/servicio-al-cliente/mensaje-recontacto.md`
+- `proyectos/parte-diario-chats/2026-12-09_parte-diario-chats_caso-inventado.md` sale-de `.claude/skills/parte-diario-chats/SKILL.md`
+- `proyectos/parte-diario-chats/2026-12-09_parte-diario-chats_caso-inventado.md` parte-de `proyectos/parte-diario-chats/README.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/meta-primera-respuesta.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/clasificar-chats.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/causa-probable.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/mensaje-recontacto.md`
+- `proyectos/parte-diario-chats/README.md` usa `.claude/skills/parte-diario-chats/SKILL.md`
