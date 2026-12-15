@@ -90,7 +90,7 @@ Plan:
 2. Guardar las reglas de clasificación y del mensaje en `areas/servicio-al-cliente/`. ✔
 3. Crear la skill `parte-diario-chats` con `crear-skill`. ✔
 4. Armar el día inventado y correr la skill sobre él. ✔
-5. Mostrar el parte a Magda y corregir lo que haga falta.
+5. Mostrar el parte a Magda y corregir lo que haga falta. ✔
 
 ## Estado y siguiente paso
 
@@ -106,7 +106,9 @@ Plan:
   cumplimiento, 4 clientes para volver a contactar y 8 causas. Correcciones a la skill: decimales con coma; el
   ejemplo de la regla del mensaje tenía cuatro frases y quedó en tres. Resultado:
   [parte del caso](2026-12-09_parte-diario-chats_caso-inventado.md).
-- **Siguiente paso:** que Magda revise el parte y diga qué está mal o qué falta.
+- **2026-12-15:** Magda revisó el parte del caso inventado y lo aprobó sin cambios. Tramo terminado.
+- **Siguiente paso:** correr la skill con un día real (bajando a mano los dos archivos) y guardar el parte en
+  `partes/`, que no se sube.
 - **Por confirmar con el Jefe SAC:** el orden de las causas probables.
 - **Queda pendiente:** que Efraín Moraga dé un acceso a los datos sin entrar con usuario al tablero. Sin eso,
   el parte depende de que alguien baje los archivos cada mañana.
