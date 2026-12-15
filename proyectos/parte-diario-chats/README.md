@@ -1,0 +1,104 @@
+# Parte diario de chats SAC
+
+- **Inicio:** 2026-12-15
+- **Dueña:** Magda González, Head of Customer Support (Maihue)
+- **Para qué se hace:** entrega del curso de Claude e IA. Es el rediseño de un proceso de servicio al cliente,
+  hecho con la skill `partir-de-un-objetivo`.
+
+## Objetivo
+
+**Objetivo de negocio:** que ningún cliente que escribe por chat se quede esperando o sin respuesta, para
+cuidar su satisfacción y evitar bajas (supuesto).
+
+**Aporte de Magda:** define cómo se atiende, la meta de primera respuesta (3 minutos o menos en al menos el
+70 % de los chats en horario) y cómo se revisa a cada ejecutiva.
+
+**Para quién es el resultado:** el Jefe SAC, que recibe el parte cada mañana, y las ejecutivas, que reciben
+comentarios al día siguiente. Además, la entrega del curso.
+
+**Cómo se sabe que quedó bien:** al correr la skill sobre un día de chats, cada chat cae en el grupo que
+dictan las reglas, y cada borrador para volver a contactar a un cliente menciona lo que ese cliente pidió.
+
+### El problema, con cifras
+
+Del README del proyecto 14 de Magda en Drive (`14_Tiempos-respuesta-chats`), chats en horario entre el 1 de
+noviembre y el 10 de diciembre de 2026:
+
+- Solo el **49,1 %** se respondió en 3 minutos o menos (noviembre 51,2 %, diciembre 43,3 %). La meta es 70 %.
+- Los chats que llegan transferidos cumplen **29,3 %**, contra 52,1 % de los que se asignan directo.
+- **138** chats se cerraron sin que ninguna ejecutiva respondiera (7,1 %).
+- En **179** chats, el último mensaje fue del cliente y quedó sin respuesta.
+- En la franja de las 17:00, el cumplimiento baja a 41 %.
+
+## Cómo se hace hoy
+
+Todo pasa por Chattigo. Vambe lo va a reemplazar, pero sigue en implementación.
+
+1. El cliente escribe por WhatsApp y el bot le responde primero.
+2. El bot deja una ficha (nota interna) y Chattigo asigna el chat a una ejecutiva.
+3. La ejecutiva responde o transfiere el chat a otra ejecutiva.
+4. La ejecutiva cierra el chat con una tipificación.
+5. El tablero SAC muestra el cumplimiento al día siguiente, desde las 09:00. Para ver el detalle chat por chat,
+   Magda baja los datos a mano.
+
+Nadie revisa a diario qué clientes quedaron sin respuesta. Los comentarios a cada ejecutiva llegan tarde o no
+llegan.
+
+## Forma elegida: rediseñar
+
+Cada mañana, Claude revisa los chats del día anterior y entrega al Jefe SAC un **parte diario**:
+
+1. **Clientes para volver a contactar:** chats cerrados sin respuesta y clientes que quedaron esperando al
+   cierre, cada uno con un borrador de mensaje listo para revisar y enviar.
+2. **Por ejecutiva:** su cumplimiento del día y los chats que no cumplieron, con la causa probable (llegó
+   transferido, se cerró sin escribir al cliente, franja de las 17:00, demora larga).
+3. **Resumen del equipo:** cumplimiento del día comparado con la meta.
+
+El Jefe SAC decide a quién recontactar y qué conversar con cada ejecutiva. Claude no envía nada.
+
+**Pasos que se quedan porque los exige algo real:** la respuesta de una persona cuando el caso la necesita, y
+la meta de 3 minutos, que está en el KPI y en la remuneración variable del equipo.
+
+**Pasos que existían por esperar, copiar o traspasar:** la revisión al día siguiente o a fin de mes, el cruce
+manual de los datos y las transferencias sin seguimiento.
+
+**Las otras dos formas, que se miraron y se dejaron:**
+
+- *Optimizar:* el mismo proceso, con un informe semanal que arma Claude. Llega tarde y no rescata al cliente.
+- *Innovar:* que la IA avise al cliente cuánto va a esperar y deje a la ejecutiva una respuesta lista al
+  derivar. Depende de Vambe, que aún no está en uso.
+
+## Lo que se necesita
+
+| Qué se necesita | Marca | Detalle |
+|---|---|---|
+| Formato de la entrega | la tengo | Lo que deja en este repositorio la skill `partir-de-un-objetivo`: este README, las reglas en `areas/` y una skill probada con un caso. |
+| Reglas para clasificar cada chat | la tengo | Salen de las definiciones del proyecto 14. Se copian en `areas/servicio-al-cliente/`. |
+| Cómo escribir el mensaje para volver a contactar a un cliente | la escribo hoy | Corto, se disculpa por la demora, retoma lo que el cliente pidió y ofrece resolverlo. |
+| Caso de prueba | la escribo hoy | Un día con unos 12 chats **inventados** que siguen la estructura real de Chattigo. No se suben datos de clientes. |
+| Bajar los datos cada día sin entrar con usuario al tablero | no la consigo hoy | Depende de Efraín Moraga (tablero SAC). Mientras tanto, se bajan a mano el detalle del tablero y el historial de conversaciones. |
+
+## Tramo elegido
+
+**Parte diario completo.** Entra la lista de clientes para volver a contactar con sus borradores, los chats que
+no cumplieron por ejecutiva con su causa probable, y el resumen del equipo. Queda fuera la bajada automática de
+los datos.
+
+Plan:
+
+1. Crear este README. ✔
+2. Guardar las reglas de clasificación y del mensaje en `areas/servicio-al-cliente/`.
+3. Crear la skill `parte-diario-chats` con `crear-skill`.
+4. Armar el día inventado y correr la skill sobre él.
+5. Mostrar el parte a Magda y corregir lo que haga falta.
+
+## Estado y siguiente paso
+
+- **2026-12-15:** se eligió el rediseño y el tramo del parte diario completo. README creado.
+- **Siguiente paso:** guardar las reglas en `areas/servicio-al-cliente/`.
+- **Queda pendiente:** que Efraín Moraga dé un acceso a los datos sin entrar con usuario al tablero. Sin eso,
+  el parte depende de que alguien baje los archivos cada mañana.
+
+## Conexiones
+
+- `sale-de` [Proyecto 14 en Drive](https://drive.google.com/drive/folders/1DYDGpVFXURh05vnqgElsz2fSgsCVAnVs): de ahí vienen las cifras, las definiciones y la estructura de los datos
