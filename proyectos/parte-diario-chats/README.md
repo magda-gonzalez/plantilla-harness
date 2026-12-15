@@ -88,7 +88,7 @@ Plan:
 
 1. Crear este README. ✔
 2. Guardar las reglas de clasificación y del mensaje en `areas/servicio-al-cliente/`. ✔
-3. Crear la skill `parte-diario-chats` con `crear-skill`.
+3. Crear la skill `parte-diario-chats` con `crear-skill`. ✔
 4. Armar el día inventado y correr la skill sobre él.
 5. Mostrar el parte a Magda y corregir lo que haga falta.
 
@@ -97,9 +97,13 @@ Plan:
 - **2026-12-15:** se eligió el rediseño y el tramo del parte diario completo. README creado.
 - **2026-12-15:** reglas guardadas en `areas/servicio-al-cliente/`: meta, clasificación, causa probable y
   mensaje para volver a contactar.
-- **Siguiente paso:** crear la skill `parte-diario-chats` con `crear-skill`.
-- **Por confirmar con el Jefe SAC:** el orden de las causas probables, el trato de «tú» y qué plantilla de
-  WhatsApp se usa cuando pasaron más de 24 horas.
+- **2026-12-15:** Magda confirma que el recontacto se envía por Chattigo como mensaje libre y que al cliente se
+  le trata de «tú».
+- **2026-12-15:** skill `parte-diario-chats` creada, con su programa (`parte_diario.py`) y un caso inventado
+  de 12 chats (`caso.md`), con lo esperado escrito antes de probar. Los partes con datos reales van en
+  `partes/`, que Git no sube.
+- **Siguiente paso:** correr la skill sobre el caso inventado y comparar con lo esperado.
+- **Por confirmar con el Jefe SAC:** el orden de las causas probables.
 - **Queda pendiente:** que Efraín Moraga dé un acceso a los datos sin entrar con usuario al tablero. Sin eso,
   el parte depende de que alguien baje los archivos cada mañana.
 

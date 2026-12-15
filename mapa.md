@@ -4,27 +4,40 @@ Lo genera `python3 scripts/grafo.py`. No se edita a mano.
 
 ```mermaid
 flowchart LR
-  n0["servicio-al-cliente/README.md"]
-  n1["causa-probable.md"]
-  n2["clasificar-chats.md"]
-  n3["mensaje-recontacto.md"]
-  n4["meta-primera-respuesta.md"]
-  n5["parte-diario-chats/README.md"]
-  n1 -->|usa| n2
-  n1 -->|parte-de| n0
-  n2 -->|usa| n4
-  n2 -->|parte-de| n0
-  n3 -->|usa| n2
-  n3 -->|parte-de| n0
-  n4 -->|parte-de| n0
-  n5 -->|usa| n4
-  n5 -->|usa| n2
-  n5 -->|usa| n1
-  n5 -->|usa| n3
+  n0["parte-diario-chats/SKILL.md"]
+  n1["servicio-al-cliente/README.md"]
+  n2["causa-probable.md"]
+  n3["clasificar-chats.md"]
+  n4["mensaje-recontacto.md"]
+  n5["meta-primera-respuesta.md"]
+  n6["2026-12-15-recontacto-por-chattigo.md"]
+  n7["parte-diario-chats/README.md"]
+  n0 -->|usa| n5
+  n0 -->|usa| n3
+  n0 -->|usa| n2
+  n0 -->|usa| n4
+  n0 -->|parte-de| n7
+  n2 -->|usa| n3
+  n2 -->|parte-de| n1
+  n3 -->|usa| n5
+  n3 -->|parte-de| n1
+  n4 -->|usa| n3
+  n4 -->|parte-de| n1
+  n5 -->|parte-de| n1
+  n6 -->|precisa| n4
+  n7 -->|usa| n5
+  n7 -->|usa| n3
+  n7 -->|usa| n2
+  n7 -->|usa| n4
 ```
 
 ## En una lista
 
+- `.claude/skills/parte-diario-chats/SKILL.md` usa `areas/servicio-al-cliente/meta-primera-respuesta.md`
+- `.claude/skills/parte-diario-chats/SKILL.md` usa `areas/servicio-al-cliente/clasificar-chats.md`
+- `.claude/skills/parte-diario-chats/SKILL.md` usa `areas/servicio-al-cliente/causa-probable.md`
+- `.claude/skills/parte-diario-chats/SKILL.md` usa `areas/servicio-al-cliente/mensaje-recontacto.md`
+- `.claude/skills/parte-diario-chats/SKILL.md` parte-de `proyectos/parte-diario-chats/README.md`
 - `areas/servicio-al-cliente/causa-probable.md` usa `areas/servicio-al-cliente/clasificar-chats.md`
 - `areas/servicio-al-cliente/causa-probable.md` parte-de `areas/servicio-al-cliente/README.md`
 - `areas/servicio-al-cliente/clasificar-chats.md` usa `areas/servicio-al-cliente/meta-primera-respuesta.md`
@@ -32,6 +45,7 @@ flowchart LR
 - `areas/servicio-al-cliente/mensaje-recontacto.md` usa `areas/servicio-al-cliente/clasificar-chats.md`
 - `areas/servicio-al-cliente/mensaje-recontacto.md` parte-de `areas/servicio-al-cliente/README.md`
 - `areas/servicio-al-cliente/meta-primera-respuesta.md` parte-de `areas/servicio-al-cliente/README.md`
+- `decisiones/2026-12-15-recontacto-por-chattigo.md` precisa `areas/servicio-al-cliente/mensaje-recontacto.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/meta-primera-respuesta.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/clasificar-chats.md`
 - `proyectos/parte-diario-chats/README.md` usa `areas/servicio-al-cliente/causa-probable.md`

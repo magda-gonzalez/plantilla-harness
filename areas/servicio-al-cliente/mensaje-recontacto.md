@@ -1,7 +1,8 @@
 # Mensaje para volver a contactar a un cliente
 
 - **Fecha:** 2026-12-15
-- **De dónde sale:** escrita hoy con Magda. El trato de «tú» es un supuesto por confirmar.
+- **De dónde sale:** escrita hoy con Magda. Trato de «tú» y envío por Chattigo confirmados por Magda el
+  2026-12-15 (ver [decisión](../../decisiones/2026-12-15-recontacto-por-chattigo.md)).
 
 ## La regla
 
@@ -16,9 +17,7 @@ Claude deja un **borrador**; lo revisa y lo envía una ejecutiva o el Jefe SAC. 
 6. **No promete** fechas, descuentos ni soluciones que la ejecutiva no ha revisado.
 7. **Sin muletillas:** nada de «esperamos que estés bien» ni «no dudes en contactarnos».
 
-**Antes de enviar:** si pasaron más de 24 horas desde el último mensaje del cliente, WhatsApp solo permite
-enviar una plantilla aprobada. En ese caso se usa la plantilla de Chattigo y el borrador sirve para seguir la
-conversación cuando el cliente conteste. Por confirmar con el Jefe SAC qué plantilla existe.
+**Cómo se envía:** por Chattigo, como mensaje libre, tratando al cliente de «tú».
 
 ## Ejemplo (cliente inventado)
 

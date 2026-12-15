@@ -3,3 +3,6 @@
 **/.env
 __pycache__/
 .claude/settings.local.json
+
+# Partes diarios con datos reales de clientes: no se suben
+proyectos/parte-diario-chats/partes/
