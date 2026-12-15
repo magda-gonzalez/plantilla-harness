@@ -1,0 +1,622 @@
+{
+ "C01": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 10:04:00",
+    "INBOUND",
+    "",
+    "",
+    "Hola, quiero saber cuándo me toca la mantención",
+    null
+   ],
+   [
+    "2026-12-09 10:05:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Pedro Fuentes. Consulta: mantención",
+    null
+   ],
+   [
+    "2026-12-09 10:05:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Ana Rojas",
+    null
+   ],
+   [
+    "2026-12-09 10:06:00",
+    "OUTBOUND",
+    "",
+    "Ana Rojas",
+    "Hola Pedro, te toca el 18 de diciembre",
+    null
+   ],
+   [
+    "2026-12-09 10:08:00",
+    "INBOUND",
+    "",
+    "",
+    "gracias!",
+    null
+   ],
+   [
+    "2026-12-09 10:15:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C02": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 11:29:00",
+    "INBOUND",
+    "",
+    "",
+    "Necesito una copia de mi boleta de noviembre",
+    null
+   ],
+   [
+    "2026-12-09 11:30:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Sofía Mella. Consulta: boleta",
+    null
+   ],
+   [
+    "2026-12-09 11:30:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Ana Rojas",
+    null
+   ],
+   [
+    "2026-12-09 11:37:00",
+    "OUTBOUND",
+    "",
+    "Ana Rojas",
+    "Hola Sofía, te la envío al correo",
+    null
+   ],
+   [
+    "2026-12-09 11:38:00",
+    "INBOUND",
+    "",
+    "",
+    "ok",
+    null
+   ],
+   [
+    "2026-12-09 11:45:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C03": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 17:24:00",
+    "INBOUND",
+    "",
+    "",
+    "El dispensador no enciende",
+    null
+   ],
+   [
+    "2026-12-09 17:25:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Luis Pardo. Consulta: falla",
+    null
+   ],
+   [
+    "2026-12-09 17:25:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Ana Rojas",
+    null
+   ],
+   [
+    "2026-12-09 17:30:00",
+    "OUTBOUND",
+    "",
+    "Ana Rojas",
+    "Hola Luis, ¿probaste desenchufarlo?",
+    null
+   ],
+   [
+    "2026-12-09 17:35:00",
+    "INBOUND",
+    "",
+    "",
+    "ya, gracias",
+    null
+   ],
+   [
+    "2026-12-09 17:40:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C04": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 09:39:00",
+    "INBOUND",
+    "",
+    "",
+    "El purificador gotea por abajo desde ayer",
+    null
+   ],
+   [
+    "2026-12-09 09:40:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Camila Vera. Consulta: falla",
+    null
+   ],
+   [
+    "2026-12-09 09:40:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Berta Soto",
+    null
+   ],
+   [
+    "2026-12-09 11:10:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C05": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 12:09:00",
+    "INBOUND",
+    "",
+    "",
+    "Me cobraron dos veces este mes",
+    null
+   ],
+   [
+    "2026-12-09 12:10:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Jorge Castro. Consulta: cobro",
+    null
+   ],
+   [
+    "2026-12-09 12:10:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Berta Soto",
+    null
+   ],
+   [
+    "2026-12-09 12:12:00",
+    "OUTBOUND",
+    "",
+    "Berta Soto",
+    "Hola Jorge, ¿me mandas foto de la boleta?",
+    null
+   ],
+   [
+    "2026-12-09 12:20:00",
+    "INBOUND",
+    "",
+    "",
+    "Te mando la foto, me cobraron $25.990 dos veces",
+    null
+   ],
+   [
+    "2026-12-09 13:30:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C06": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 13:59:00",
+    "INBOUND",
+    "",
+    "",
+    "Quiero cambiar el día de mi visita",
+    null
+   ],
+   [
+    "2026-12-09 14:00:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Marta Lagos. Consulta: visita",
+    null
+   ],
+   [
+    "2026-12-09 14:00:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Carla Díaz",
+    null
+   ],
+   [
+    "2026-12-09 14:04:00",
+    "NOTIFICATION",
+    "TRANSFER",
+    "",
+    "Chat transferido",
+    null
+   ],
+   [
+    "2026-12-09 14:04:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Berta Soto",
+    null
+   ],
+   [
+    "2026-12-09 14:10:00",
+    "OUTBOUND",
+    "",
+    "Berta Soto",
+    "Hola Marta, ¿qué día te acomoda?",
+    null
+   ],
+   [
+    "2026-12-09 14:11:00",
+    "INBOUND",
+    "",
+    "",
+    "El jueves",
+    null
+   ],
+   [
+    "2026-12-09 14:12:00",
+    "OUTBOUND",
+    "",
+    "Berta Soto",
+    "Listo, quedó el jueves",
+    null
+   ],
+   [
+    "2026-12-09 14:20:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C07": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 17:39:00",
+    "INBOUND",
+    "",
+    "",
+    "No me llegó el técnico",
+    null
+   ],
+   [
+    "2026-12-09 17:40:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Raúl Peña. Consulta: visita",
+    null
+   ],
+   [
+    "2026-12-09 17:40:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Ana Rojas",
+    null
+   ],
+   [
+    "2026-12-09 17:42:00",
+    "NOTIFICATION",
+    "TRANSFER",
+    "",
+    "Chat transferido",
+    null
+   ],
+   [
+    "2026-12-09 17:42:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Berta Soto",
+    null
+   ],
+   [
+    "2026-12-09 17:48:00",
+    "OUTBOUND",
+    "",
+    "Berta Soto",
+    "Hola Raúl, reviso y te aviso",
+    null
+   ],
+   [
+    "2026-12-09 17:55:00",
+    "OUTBOUND",
+    "",
+    "Berta Soto",
+    "Te reagendé para mañana",
+    null
+   ],
+   [
+    "2026-12-09 18:00:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C08": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 10:14:00",
+    "INBOUND",
+    "",
+    "",
+    "Quiero dar de baja el servicio",
+    null
+   ],
+   [
+    "2026-12-09 10:15:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Elena Ruiz. Consulta: baja",
+    null
+   ],
+   [
+    "2026-12-09 10:15:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Carla Díaz",
+    null
+   ],
+   [
+    "2026-12-09 10:40:00",
+    "OUTBOUND",
+    "",
+    "Carla Díaz",
+    "Hola Elena, te ayudo con eso",
+    null
+   ],
+   [
+    "2026-12-09 10:41:00",
+    "INBOUND",
+    "",
+    "",
+    "Gracias",
+    null
+   ],
+   [
+    "2026-12-09 10:50:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C09": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 14:59:00",
+    "INBOUND",
+    "",
+    "",
+    "¿Tienen bidones de 20 litros?",
+    null
+   ],
+   [
+    "2026-12-09 15:00:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Tomás Gil. Consulta: venta",
+    null
+   ],
+   [
+    "2026-12-09 15:00:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Carla Díaz",
+    null
+   ],
+   [
+    "2026-12-09 15:01:00",
+    "OUTBOUND",
+    "",
+    "Carla Díaz",
+    "Hola Tomás, sí, te paso el enlace",
+    null
+   ],
+   [
+    "2026-12-09 15:10:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C10": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 16:19:00",
+    "INBOUND",
+    "",
+    "",
+    "¿A qué hora llega el técnico?",
+    null
+   ],
+   [
+    "2026-12-09 16:20:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Inés Mora. Consulta: visita",
+    null
+   ],
+   [
+    "2026-12-09 16:20:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Carla Díaz",
+    null
+   ],
+   [
+    "2026-12-09 16:23:00",
+    "OUTBOUND",
+    "",
+    "Carla Díaz",
+    "Hola Inés, entre 14 y 18 h",
+    null
+   ],
+   [
+    "2026-12-09 16:24:00",
+    "INBOUND",
+    "",
+    "",
+    "ok 👍",
+    null
+   ],
+   [
+    "2026-12-09 16:30:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C11": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 10:59:00",
+    "INBOUND",
+    "",
+    "",
+    "Necesito cambiar la fecha de instalación, no voy a estar el viernes",
+    null
+   ],
+   [
+    "2026-12-09 11:00:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Diego Soto. Consulta: instalación",
+    null
+   ],
+   [
+    "2026-12-09 11:00:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Carla Díaz",
+    null
+   ],
+   [
+    "2026-12-09 12:30:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ },
+ "C12": {
+  "tel": "inventado",
+  "m": [
+   [
+    "2026-12-09 19:29:00",
+    "INBOUND",
+    "",
+    "",
+    "Me cambié de casa, ¿cómo actualizo la dirección?",
+    null
+   ],
+   [
+    "2026-12-09 19:30:00",
+    "INTERNAL",
+    "",
+    "Bot SAC",
+    "Cliente: Paula Reyes. Consulta: dirección",
+    null
+   ],
+   [
+    "2026-12-09 19:30:00",
+    "NOTIFICATION",
+    "",
+    "",
+    "CHAT ASIGNADO A AGENTE Ana Rojas",
+    null
+   ],
+   [
+    "2026-12-09 21:00:00",
+    "OUTBOUND",
+    "",
+    "Autorespuesta",
+    "Gracias por contactarnos. Que tengas un buen día.",
+    null
+   ]
+  ]
+ }
+}
