@@ -107,6 +107,12 @@ Plan:
   ejemplo de la regla del mensaje tenía cuatro frases y quedó en tres. Resultado:
   [parte del caso](2026-12-09_parte-diario-chats_caso-inventado.md).
 - **2026-12-15:** Magda revisó el parte del caso inventado y lo aprobó sin cambios. Tramo terminado.
+- **2026-12-15 (cierre):** se guardaron en `memory/` tres hechos: cifras con coma decimal, repositorio
+  público y acceso a GitHub. Se abrió una propuesta de cambio (pull request) para juntar la rama con `main`.
+- **No tocar:** el caso inventado (`caso.md` y `caso/`), porque es la prueba de la skill. Si se cambia una
+  regla, se corrige el caso y se vuelve a probar.
+- **Pendiente:** validar el orden de las causas con el Jefe SAC, y con Efraín Moraga cómo mide Chattigo los
+  chats transferidos.
 - **Siguiente paso:** correr la skill con un día real (bajando a mano los dos archivos) y guardar el parte en
   `partes/`, que no se sube.
 - **Por confirmar con el Jefe SAC:** el orden de las causas probables.
