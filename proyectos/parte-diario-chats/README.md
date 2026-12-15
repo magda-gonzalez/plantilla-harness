@@ -87,7 +87,7 @@ los datos.
 Plan:
 
 1. Crear este README. ✔
-2. Guardar las reglas de clasificación y del mensaje en `areas/servicio-al-cliente/`.
+2. Guardar las reglas de clasificación y del mensaje en `areas/servicio-al-cliente/`. ✔
 3. Crear la skill `parte-diario-chats` con `crear-skill`.
 4. Armar el día inventado y correr la skill sobre él.
 5. Mostrar el parte a Magda y corregir lo que haga falta.
@@ -95,10 +95,18 @@ Plan:
 ## Estado y siguiente paso
 
 - **2026-12-15:** se eligió el rediseño y el tramo del parte diario completo. README creado.
-- **Siguiente paso:** guardar las reglas en `areas/servicio-al-cliente/`.
+- **2026-12-15:** reglas guardadas en `areas/servicio-al-cliente/`: meta, clasificación, causa probable y
+  mensaje para volver a contactar.
+- **Siguiente paso:** crear la skill `parte-diario-chats` con `crear-skill`.
+- **Por confirmar con el Jefe SAC:** el orden de las causas probables, el trato de «tú» y qué plantilla de
+  WhatsApp se usa cuando pasaron más de 24 horas.
 - **Queda pendiente:** que Efraín Moraga dé un acceso a los datos sin entrar con usuario al tablero. Sin eso,
   el parte depende de que alguien baje los archivos cada mañana.
 
 ## Conexiones
 
 - `sale-de` [Proyecto 14 en Drive](https://drive.google.com/drive/folders/1DYDGpVFXURh05vnqgElsz2fSgsCVAnVs): de ahí vienen las cifras, las definiciones y la estructura de los datos
+- `usa` [Meta de primera respuesta](../../areas/servicio-al-cliente/meta-primera-respuesta.md): define cuándo un chat cumple
+- `usa` [Clasificar los chats del día](../../areas/servicio-al-cliente/clasificar-chats.md): reparte los chats en grupos
+- `usa` [Causa probable](../../areas/servicio-al-cliente/causa-probable.md): explica por qué un chat no cumplió
+- `usa` [Mensaje para volver a contactar](../../areas/servicio-al-cliente/mensaje-recontacto.md): guía los borradores
